@@ -85,7 +85,7 @@ function loadPosts() {
     const firstP = (html.match(/<p>([\s\S]*?)<\/p>/) || [, ''])[1];
     const excerpt = data.excerpt || clip(stripTags(firstP) || text, 180);
     const cover = data.cover || (html.match(/<img[^>]+src="([^"]+)"/) || [])[1] || '';
-    posts.push({ file, title: data.title, date, stamp: stamp.length > 10 ? stamp.replace(' ', 'T') : stamp + 'T00:00', category, tags: Array.isArray(data.tags) ? data.tags : [], url, cover,
+    posts.push({ file, title: data.title, date, updated: String(data.updated || date).slice(0, 10), stamp: stamp.length > 10 ? stamp.replace(' ', 'T') : stamp + 'T00:00', category, tags: Array.isArray(data.tags) ? data.tags : [], url, cover,
       excerpt, html, toc, readMin: Math.max(1, Math.round(words / 220)), draft: !!data.draft, archived: !!data.archived });
   }
   return posts.sort((a, b) => b.stamp.localeCompare(a.stamp) || a.title.localeCompare(b.title));
@@ -113,14 +113,14 @@ function header(current) {
 </header>`;
 }
 
-const footer = () => `<footer class="site-footer"><div class="inner">
+const footer = () => `<footer class="site-footer" data-nosnippet><div class="inner">
   <span class="copy">© ${new Date().getFullYear()} ${esc(site.title)}</span>
-  <nav aria-label="Liên kết cuối trang"><a href="/tat-ca/">Tất cả bài viết</a><a href="/luu-tru/">Lưu trữ</a><a href="/gioi-thieu/">Giới thiệu</a><a href="/rss.xml">RSS</a><a href="mailto:${esc(site.email)}">${esc(site.email)}</a></nav>
+  <nav aria-label="Liên kết cuối trang"><a href="/tat-ca/">Tất cả bài viết</a> <a href="/luu-tru/">Lưu trữ</a> <a href="/gioi-thieu/">Giới thiệu</a> <a href="/rss.xml">RSS</a> <a href="mailto:${esc(site.email)}">${esc(site.email)}</a></nav>
 </div></footer>`;
 
 function layout({ title, description, url, body, image, type = 'website', bodyClass = '' }) {
   const fullTitle = title ? `${title} – ${site.title}` : `${site.title} – ${site.tagline}`;
-  const desc = description || site.tagline;
+  const desc = description || site.description || site.tagline;
   const canonical = SITE_URL + url;
   const img = image ? (image.startsWith('http') ? image : SITE_URL + image) : SITE_URL + '/og-image.png';
   return `<!doctype html>
@@ -393,8 +393,15 @@ function build() {
   write('404.html', notFoundPage());
   write('rss.xml', rss(published.filter(p => !p.archived)));
   write('search-index.json', JSON.stringify(visible.map(p => ({ t: p.title, u: p.url, c: catBySlug[p.category].name, d: fmtDate(p.date), e: p.excerpt, k: p.tags.join(' '), b: clip(stripTags(p.html), 4000) }))));
-  const urls = ['/', '/tat-ca/', '/luu-tru/', '/gioi-thieu/', ...cats.map(c => catUrl(c.slug)), ...published.map(p => p.url)];
-  write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${SITE_URL}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
+  // lastmod: bài lấy ngày sửa (updated) hoặc ngày đăng; trang danh sách lấy ngày của bài mới nhất bên trong
+  const newest = list => list.reduce((m, p) => p.updated > m ? p.updated : m, '');
+  const urls = [
+    ['/', newest(listed)], ['/tat-ca/', newest(listed)], ['/luu-tru/', newest(archived)], ['/gioi-thieu/', ''],
+    ...cats.map(c => [catUrl(c.slug), newest(listed.filter(p => p.category === c.slug))]),
+    ...published.map(p => [p.url, p.updated]),
+  ];
+  const loc = u => esc(SITE_URL + encodeURI(decodeURI(u)));
+  write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, d]) => `<url><loc>${loc(u)}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`);
   write('robots.txt', `User-agent: *\nDisallow: /admin/\nSitemap: ${SITE_URL}/sitemap.xml\n`);
   console.log(`✓ ${posts.length} bài, ${cats.length} chuyên mục → dist/ (${Date.now() - t0}ms)`);
 }
