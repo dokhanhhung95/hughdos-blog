@@ -5,7 +5,7 @@ category: football
 tags:
   - Liverpool
   - Premier League
-cover: /images/uploads/pasted-image-1795783017831.png
+cover: /images/uploads/pasted-image-1795783017831.webp
 excerpt: ''
 draft: false
 ---

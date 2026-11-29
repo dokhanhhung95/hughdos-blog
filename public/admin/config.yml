@@ -18,6 +18,18 @@ logo_url: /favicon.svg
 media_folder: public/images/uploads
 public_folder: /images/uploads
 
+# Ảnh JPG/PNG tải lên được tự nén sang WebP ngay trong trình duyệt trước khi lưu
+media_libraries:
+  default:
+    config:
+      slugify_filename: true
+      transformations:
+        raster_image:
+          format: webp
+          quality: 80
+          width: 1600
+          height: 2400
+
 collections:
   - name: posts
     label: Bài viết

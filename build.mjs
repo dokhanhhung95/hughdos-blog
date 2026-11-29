@@ -29,9 +29,17 @@ function parseFrontmatter(src) {
   const m = src.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?/);
   if (!m) return { data: {}, body: src };
   const data = {};
+  let lastKey = null;
   for (const line of m[1].split(/\r?\n/)) {
+    const item = line.match(/^\s+-\s+(.*)$/);   // danh sách dạng nhiều dòng (CMS hay ghi kiểu này)
+    if (item && lastKey) {
+      if (!Array.isArray(data[lastKey])) data[lastKey] = [];
+      data[lastKey].push(item[1].trim().replace(/^["']|["']$/g, ''));
+      continue;
+    }
     const kv = line.match(/^([A-Za-z_][\w-]*):\s*(.*)$/);
     if (!kv) continue;
+    lastKey = kv[1];
     let v = kv[2].trim();
     if (v === 'true' || v === 'false') v = v === 'true';
     else if (v.startsWith('[')) { try { v = JSON.parse(v); } catch { v = v.slice(1, -1).split(',').map(x => x.trim().replace(/^["']|["']$/g, '')).filter(Boolean); } }
