@@ -5,9 +5,10 @@ category: football
 tags:
   - Liverpool
   - Premier League
-cover: /images/uploads/pasted-image-1795783017831.webp
+cover: /images/uploads/pasted-image-1796003825405.webp
 excerpt: ''
 draft: false
+archived: false
 ---
 
 Bảy bàn thắng, không bàn thua, và một trận derby Merseyside đang chờ ở cuối tuần.
