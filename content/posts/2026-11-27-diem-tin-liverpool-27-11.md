@@ -1,5 +1,5 @@
 ---
-title: 'Điểm tin Liverpool 27/11: Hai trận, bảy bàn, sạch lưới trước derby Merseyside'
+title: 'Điểm tin Liverpool 27/11: 2 trận 7 bàn, sạch lưới trước derby Merseyside'
 date: 2026-11-27
 category: football
 tags:
