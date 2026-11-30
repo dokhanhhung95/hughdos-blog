@@ -1,9 +1,14 @@
 ---
-title: "Điểm tin Liverpool 30/11: 21 cú sút, một bàn phản lưới, derby chia điểm"
+title: 'Điểm tin Liverpool 30/11: 21 cú sút, một bàn phản lưới, derby chia điểm'
 date: 2026-11-30
 category: football
-tags: ["Liverpool", "Premier League"]
+tags:
+  - Liverpool
+  - Premier League
+cover: /images/uploads/pasted-image-1796003791991.webp
+excerpt: ''
 draft: false
+archived: false
 ---
 
 Liverpool dẫn trước sau năm phút, tung 21 cú sút, nhưng rời Hill Dickinson Stadium chỉ với một điểm vì bàn phản lưới nhà của Jeremie Frimpong.
