@@ -9,7 +9,7 @@ tags:
   - atlus
   - game-design
   - design
-cover: /images/uploads/pasted-image-1796353978707.webp
+cover: /images/uploads/pasted-image-1796354525551.webp
 excerpt: ''
 draft: false
 archived: false
@@ -65,11 +65,11 @@ https://www.youtube.com/watch?v=L4ypdFi8zo8
 
 https://www.youtube.com/watch?v=q6i8o3kkO9k
 
-Với P3 Reload, art director Kumagai kể ý tưởng xuất phát từ màu xanh của bản gốc cùng hình ảnh nước chảy và bong bóng, lấy cảm hứng từ đảo Port Island và cả "biển trong tâm trí" của nhân vật chính. Team còn đi hỏi lại đội ngũ làm Persona 3 gốc và được biết họ vốn đã nghĩ đến nước chuyển động từ năm 2006. ([Automaton](https://automaton-media.com/en/news/20240207-26873/), [Megami Tensei Wiki](https://www.megatenwiki.com/wiki/Persona_3_Reload))
+Với P3 Reload, art director Kumagai kể ý tưởng xuất phát từ màu xanh của bản gốc cùng hình ảnh nước chảy và bong bóng, lấy cảm hứng từ đảo Port Island và cả "biển trong tâm trí" của nhân vật chính. Team còn đi hỏi lại đội ngũ làm Persona 3 gốc và được biết họ vốn đã nghĩ đến nước chuyển động từ năm 2006. (
 
-Với Metaphor, hành trình tìm phong cách không hề suôn sẻ. Koji Ise kể ở GDC 2025 rằng các bản nháp đầu tiên thử hướng hoài cổ thời NES, hướng giấy da cổ, rồi cả một hướng na ná Persona, nhưng đều bị loại vì thiếu bản sắc, quá tối hoặc quá rườm. Chỉ khi Hashino khuyên anh bớt nghe người khác và tập trung vào điều mình muốn, team mới chốt được kim chỉ nam "hyper stylish" với bốn trụ cột: ngầu, nhập tâm, gợi tò mò và đáng bàn tán. ([GamesRadar](https://www.gamesradar.com/games/jrpg/the-lead-ui-designer-on-metaphor-refantazio-had-never-designed-for-a-game-before-he-just-rolled-up-and-made-some-of-the-best-ui-ive-ever-seen-in-a-jrpg))
+Với Metaphor, hành trình tìm phong cách không hề suôn sẻ. Koji Ise kể ở GDC 2025 rằng các bản nháp đầu tiên thử hướng hoài cổ thời NES, hướng giấy da cổ, rồi cả một hướng na ná Persona, nhưng đều bị loại vì thiếu bản sắc, quá tối hoặc quá rườm. Chỉ khi Hashino khuyên anh bớt nghe người khác và tập trung vào điều mình muốn, team mới chốt được kim chỉ nam "hyper stylish" với bốn trụ cột: ngầu, nhập tâm, gợi tò mò và đáng bàn tán.
 
-Tôi đặc biệt thích chi tiết P4 Revival: dù làm lại toàn bộ giao diện, Atlus vẫn giữ màu vàng làm "DNA", giống cách P3 Reload giữ màu xanh. ([GamesRadar](https://www.gamesradar.com/games/persona/atlus-youve-done-it-again-new-look-at-persona-4-revivals-stylish-menu-ui-confirms-a-complete-transformation-for-the-og-jrpg/))
+Tôi đặc biệt thích chi tiết P4 Revival: dù làm lại toàn bộ giao diện, Atlus vẫn giữ màu vàng làm "DNA", giống cách P3 Reload giữ màu xanh.
 
 ## Bốn nguyên tắc làm nên "chất Atlus"
 
