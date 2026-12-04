@@ -11,7 +11,7 @@ tags:
   - design
 cover: /images/uploads/pasted-image-1796353978707.webp
 excerpt: ''
-draft: true
+draft: false
 archived: false
 ---
 
