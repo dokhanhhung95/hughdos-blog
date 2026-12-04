@@ -3,51 +3,41 @@ title: Đằng sau giao diện menu sexy của Persona! Triết lý thiết kế
 date: 2026-12-04T10:10
 category: design
 tags:
- - ui
- - ux
- - persona
- - atlus
- - game-design
- - design
+  - ui
+  - ux
+  - persona
+  - atlus
+  - game-design
+  - design
 cover: /images/uploads/pasted-image-1796354525551.webp
 excerpt: ''
 draft: false
 archived: false
 ---
 
-Có một kiểu khen rất lạ mà gần như chỉ game của Atlus mới nhận được: người ta chụp màn hình… cái menu. Không phải boss, không phải cảnh cắt, mà là màn hình chọn đồ, chọn kỹ năng, bấm nút Pause. Persona 3 Reload ra mắt đầu năm 2024 và thứ lan truyền mạnh nhất trên mạng xã hội lại là menu tạm dừng, đến mức nhiều người gọi nó là "menu gợi cảm nhất lịch sử game".
+Có một kiểu khen rất lạ mà gần như chỉ game của Atlus mới nhận được, đó là người ta chụp màn hình để khen cái menu. Không phải boss, không phải cảnh cắt, mà là màn hình chọn đồ, chọn kỹ năng, bấm nút Pause. 
 
-Phần lớn game thường coi menu là lớp "vỏ" trung tính, càng vô hình càng tốt, thậm chí người ta còn phát minh ra tính năng ẩn HUD. Atlus thì khác, họ coi giao diện là một phần của nhân vật, của câu chuyện, của cảm xúc. 
+Một giao diện rất phô trương, animation nhảy múa trước mắt người chơi, màu sắc tương phản gần như cực đại, đi ngược hẳn thuần phong mỹ tục của ngành UXUI: simple, consistent, informative ... Ấy vậy mà lại rất khéo léo, ấn tượng và sống động đến mức chiếm trọn spotlight của game.
+
+Phần lớn dev thường coi menu chỉ là lớp vỏ, càng vô hình càng tốt, thậm chí người ta còn phát minh ra tính năng ẩn HUD. Atlus thì khác, họ coi giao diện là một phần của nhân vật, của câu chuyện, của cảm xúc. 
 
 Câu hỏi là: Họ làm vậy để làm gì? Nó có thật sự "tốt" về mặt UX không? Và tôi, với tư cách là 1 UXUI đang làm việc tại ngân hàng, học được gì từ đó.
 
 ## Không phải phép màu, mà là cách tổ chức đội ngũ
 
-Trước khi bàn chuyện màu sắc hay font chữ, tôi nghĩ bí mật lớn nhất của Atlus nằm ở chỗ khác: họ đặt UI vào đâu trong bộ máy làm game.
+Trước khi bàn chuyện màu sắc hay font chữ, tôi nghĩ bí mật lớn nhất của Atlus nằm ở chỗ: họ đặt UI design vào đâu trong bộ máy làm game.
 
-Trong một cuộc phỏng vấn với Denfaminicogamer, đạo diễn Katsura Hashino (người đứng sau Persona 3, 4, 5 và Metaphor: ReFantazio) chỉ ra một thói quen của ngành game Nhật: UI thường được giao cho nhân viên mới, còn designer giỏi nhất thì đi vẽ nhân vật và bối cảnh. Ông thẳng thừng gọi đó là một sai lầm, và nói đó là lý do designer UI ở Atlus được trả lương cao.
+Trong một cuộc phỏng vấn với Denfaminicogamer, đạo diễn **Katsura Hashino** (người đứng sau Persona 3, 4, 5 và Metaphor: ReFantazio) chỉ ra một thói quen của ngành game Nhật: UI design thường được giao cho nhân viên mới, còn designer giỏi nhất thì đi vẽ nhân vật và bối cảnh. Ông thẳng thừng gọi đó là một sai lầm, và nói rằng UI Designer ở Atlus được trả lương cao, vì:
 
-Vài chi tiết đáng để ý:
-
-- **Giữ người lâu năm.** Maki Hikizu, lead interface designer của Persona 3 Reload, từng làm UI cho Persona 5, Persona 5 Royal và Persona Q2. Kinh nghiệm được tích lũy qua từng dự án chứ không phải làm lại từ đầu.
+- **Họ sử dụng senior designer.** Những người chủ chốt làm UI cho Persona 3 Reload, từng làm UI cho Persona 5, Persona 5 Royal và Persona Q2. Kinh nghiệm được tích lũy qua từng dự án chứ không phải làm lại từ đầu.
 - **Cả team cùng hiểu tầm quan trọng của UI.** Producer Ryota Niitsuma của P3 Reload kể rằng toàn bộ đội Persona làm việc với nhận thức chung về vai trò của giao diện.
-- **Dám trao quyền cho người mới có tư duy khác.** Koji Ise, lead UI của Metaphor, vào Atlus năm 2018 sau thời gian làm web trong ngành quảng cáo, và Metaphor là game đầu tiên anh thiết kế.
+- **Dám trao quyền cho người mới có tư duy táo bạo, đổi mới.** Koji Ise, lead UI của Metaphor, vào Atlus năm 2018 sau thời gian làm web trong ngành quảng cáo, và Metaphor là game đầu tiên anh thiết kế.
 
-Hashino cũng giải thích vì sao RPG cần đầu tư UI hơn thể loại khác: người chơi dành rất nhiều thời gian để chỉnh trang bị, đội hình, kỹ năng, tức là sống trong menu. Một khi bạn thừa nhận menu chiếm một phần lớn thời gian trải nghiệm, việc đầu tư vào nó trở thành chuyện hiển nhiên chứ không còn là xa xỉ.
+Hashino cũng giải thích một cách rất hợp lý, vì sao RPG cần đầu tư UI hơn thể loại khác: người chơi dành rất nhiều thời gian để chỉnh trang bị, đội hình, kỹ năng, tức là sống trong menu. Một khi bạn thừa nhận menu chiếm một phần lớn thời gian trải nghiệm, việc đầu tư vào nó trở thành chuyện hiển nhiên chứ không còn là xa xỉ.
 
-## Mỗi game một ngôn ngữ, không có "design system chung"
+## Không có "Design System"
 
-Điều khiến tôi ngạc nhiên nhất: Atlus gần như không tái sử dụng phong cách giữa các game. Mỗi tựa có một màu chủ đạo và một ẩn dụ thị giác riêng, và ẩn dụ đó luôn bắt nguồn từ chủ đề của câu chuyện.
-
-| Game | Màu chủ đạo | Ẩn dụ thị giác | Nó nói gì về câu chuyện |
-| --- | --- | --- | --- |
-| Persona 3 Reload (2024) | Xanh dương lạnh | Nước, bong bóng, mảnh kính; nhân vật chìm dần trong lòng nước | Cái chết, sự cô đơn, nội tâm nhân vật chính |
-| Persona 4 (bản gốc) | Vàng tươi | TV, kênh truyền hình, không khí show tạp kỹ | Sự thật bị che đậy sau màn ảnh và truyền thông |
-| Persona 5 Royal | Đỏ, đen, trắng | Pop-punk, chữ cắt dán kiểu thư tống tiền, góc cạnh sắc nhọn | Nổi loạn, chống lại trật tự xã hội |
-| Metaphor: ReFantazio (2024) | Nhiều màu, chất vẽ tay | Tranh vẽ, chữ rune mã hóa từ Esperanto, nhân vật nằm dài ở menu chính | Giả tưởng phương Tây nhìn qua lăng kính Atlus |
-| Persona 4 Revival (18/02/2027) | Xanh ngọc và vàng | Phản chiếu, nền tối, nhiều kiểu chữ nổi bật | Làm mới P4 nhưng giữ "gen" màu vàng cũ |
-
-Ảnh chụp màn hình không nói hết được, vì một nửa cái hay nằm ở chuyển động. Bạn nên xem các menu này "chạy" trước khi đọc tiếp:
+Điều khiến tôi ngạc nhiên nhất: Atlus gần như không tái sử dụng phong cách giữa các game. Mỗi tựa có một màu chủ đạo và một ẩn dụ thị giác riêng, và ẩn dụ đó luôn bắt nguồn từ chủ đề câu chuyện. Ảnh chụp màn hình không nói hết được, vì một nửa cái hay nằm ở chuyển động. Bạn nên xem các menu này "chạy" trước khi đọc tiếp:
 
 **Persona 3 Reload:** đi qua toàn bộ menu tạm dừng, để ý các lá bài lật và mặt nhân vật phản chiếu trên mảnh kính.
 
@@ -65,11 +55,51 @@ https://www.youtube.com/watch?v=L4ypdFi8zo8
 
 https://www.youtube.com/watch?v=q6i8o3kkO9k
 
-Với P3 Reload, art director Kumagai kể ý tưởng xuất phát từ màu xanh của bản gốc cùng hình ảnh nước chảy và bong bóng, lấy cảm hứng từ đảo Port Island và cả "biển trong tâm trí" của nhân vật chính. Team còn đi hỏi lại đội ngũ làm Persona 3 gốc và được biết họ vốn đã nghĩ đến nước chuyển động từ năm 2006. (
+Tuy không tái sử dụng assets, nhưng ta vẫn thấy có sự nhất quán qua các phần game khác nhau. Điều này nếu giải thích thuần theo hướng UI sẽ khó có thể trình bày, mà phải nói đến UX.
 
-Với Metaphor, hành trình tìm phong cách không hề suôn sẻ. Koji Ise kể ở GDC 2025 rằng các bản nháp đầu tiên thử hướng hoài cổ thời NES, hướng giấy da cổ, rồi cả một hướng na ná Persona, nhưng đều bị loại vì thiếu bản sắc, quá tối hoặc quá rườm. Chỉ khi Hashino khuyên anh bớt nghe người khác và tập trung vào điều mình muốn, team mới chốt được kim chỉ nam "hyper stylish" với bốn trụ cột: ngầu, nhập tâm, gợi tò mò và đáng bàn tán.
+### Mỗi game một ngôn ngữ thị giác
 
-Tôi đặc biệt thích chi tiết P4 Revival: dù làm lại toàn bộ giao diện, Atlus vẫn giữ màu vàng làm "DNA", giống cách P3 Reload giữ màu xanh.
+**Persona 3 Reload: chìm xuống nước**
+
+- **Màu:** xanh dương lạnh.
+- **Ẩn dụ:** nước, bong bóng, mảnh kính; ở menu chính, nhân vật chính chìm dần trong lòng nước.
+- **Câu chuyện:** cái chết, sự cô đơn, nội tâm của nhân vật chính.
+
+Art director Kumagai kể ý tưởng xuất phát từ màu xanh của bản gốc cùng hình ảnh nước chảy và bong bóng, lấy cảm hứng từ đảo Port Island và cả "biển trong tâm trí" của nhân vật chính. Team còn đi hỏi lại đội ngũ làm Persona 3 gốc và được biết họ vốn đã nghĩ đến nước chuyển động từ năm 2006.
+
+**Persona 4 và Persona 4 Revival: bật TV lên**
+
+- **Màu:** vàng tươi; bản Revival thêm xanh ngọc.
+- **Ẩn dụ:** TV, kênh truyền hình, không khí show tạp kỹ; Revival thêm phản chiếu, nền tối và nhiều kiểu chữ nổi bật.
+- **Câu chuyện:** sự thật bị che giấu sau màn hình và truyền thông.
+
+Dù làm lại toàn bộ giao diện, Atlus vẫn giữ màu vàng làm "DNA" cho Revival, giống cách P3 Reload giữ màu xanh.
+
+**Persona 5 Royal: lá thư tống tiền**
+
+- **Màu:** đỏ, đen, trắng.
+- **Ẩn dụ:** pop-punk, chữ cắt dán kiểu thư tống tiền, góc cạnh sắc nhọn.
+- **Câu chuyện:** nổi loạn, chống lại trật tự xã hội.
+
+**Metaphor: ReFantazio: bức tranh sống**
+
+- **Màu:** nhiều màu, chất vẽ tay.
+- **Ẩn dụ:** tranh vẽ, chữ rune mã hóa từ Esperanto, nhân vật nằm dài ở menu chính.
+- **Câu chuyện:** giả tưởng phương Tây nhìn qua lăng kính Atlus.
+
+Hành trình tìm phong cách cho Metaphor không hề suôn sẻ. Koji Ise kể ở GDC 2025 rằng các bản nháp đầu tiên thử hướng hoài cổ thời NES, hướng giấy da cổ, rồi cả một hướng na ná Persona, nhưng đều bị loại vì thiếu bản sắc, quá tối hoặc quá rườm. Chỉ khi Hashino khuyên anh bớt nghe người khác và tập trung vào điều mình muốn, team mới chốt được kim chỉ nam "hyper stylish" với bốn trụ cột: ngầu, nhập tâm, gợi tò mò và đáng bàn tán.
+
+### Cái nhất quán nằm ở cảm xúc
+
+Đặt bốn bộ giao diện cạnh nhau, gần như không có chi tiết hình ảnh nào trùng. Vậy mà người chơi quen Persona mở một game mới lên vẫn thấy ngay "đúng chất Atlus". Thứ được giữ lại không phải component, mà là một chuỗi cảm xúc lặp đi lặp lại.
+
+- **Mở menu là nhìn vào bên trong nhân vật.** Menu không phải màn hình cài đặt, mà là lúc nhân vật lộ diện: chìm trong nước ở P3 Reload, tạo dáng ngạo nghễ ở P5 Royal, nằm dài lặng lẽ ở Metaphor. Bấm Pause không đẩy người chơi ra ngoài, mà kéo họ lại gần nhân vật hơn.
+- **Cái gì cũng có phản hồi.** Mỗi lần bấm đều có chuyển động và âm thanh đi kèm, nhanh và dứt khoát. Cảm giác "mình đang điều khiển một thứ rất ngầu" có mặt ở mọi phần, dù hình thức khác hẳn nhau.
+- **Thời gian là thứ người chơi cảm nhận được.** Các game này đều xoay quanh lịch, và mỗi ngày trôi qua là một màn chuyển cảnh nhỏ. Ở P3, vầng trăng đếm ngược tới đêm trăng tròn; ở P4, dự báo thời tiết báo trước những ngày sương mù. Ngày tháng không còn là con số, mà là lời nhắc thời gian đang trôi và người chơi phải chọn làm gì với nó.
+- **Màu sắc mang cảm xúc của câu chuyện.** Xanh lạnh của P3 khiến người chơi lắng xuống và cô đơn; đỏ đen của P5 Royal khiến họ hưng phấn, muốn phá luật. Hình thức khác nhau nhưng chung một nguyên tắc: UI phải khiến người chơi cảm thấy điều nhân vật đang cảm thấy.
+- **Lạ mắt nhưng không lạ tay.** Dù bố cục mỗi game mỗi khác, cấu trúc menu gần như giữ nguyên: Skill, Item, Equip, Persona (hay Party), Status, rồi Quest hoặc Calendar. Người chơi cũ không phải học lại cách dùng, chỉ cần làm quen với vẻ ngoài mới.
+
+Nói theo ngôn ngữ của người làm sản phẩm: Atlus vẫn có design system, chỉ là nó nằm ở tầng kiến trúc thông tin và cảm xúc, chứ không nằm trong thư viện component.
 
 ## Bốn nguyên tắc làm nên "chất Atlus"
 
