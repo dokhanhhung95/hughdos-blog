@@ -129,7 +129,7 @@ Khả năng cao là tôi sẽ không thể thiết kế app ngân hàng trông n
 | Phản hồi bằng chuyển động | Nên có micro-interaction  dành cho các thao tác người dùng sử dụng thường xuyên |
 | Đơn sắc, tương phản cao | Bố cục thiết kế càng mạnh, sử dụng màu sắc càng phải tiết chế |
 
-Điểu đáng học hỏi nhất không phải là phong cách thiết kế của họ, mà là một thái độ: họ tôn trọng những màn hình mà người ta hay coi là "phụ". Trong bất kỳ sản phẩm nào, nơi người dùng dành nhiều thời gian nhất cũng là nơi xứng đáng được chăm chút nhất. Còn bạn thì sao, màn menu nào của Atlus khiến bạn phải bấm nút chụp màn hình?
+Suy cho cùng, điều đáng học hỏi nhất không phải là phong cách thiết kế, mà là thái độ của họ: họ tôn trọng những màn hình mà người ta hay coi là "phụ". Trong bất kỳ sản phẩm nào, nơi người dùng dành nhiều thời gian nhất cũng là nơi xứng đáng được chăm chút nhất. Còn bạn thì sao, màn menu nào của Atlus khiến bạn phải bấm nút chụp màn hình?
 
 ## Nguồn tham khảo
 
