@@ -55,8 +55,6 @@ https://www.youtube.com/watch?v=L4ypdFi8zo8
 
 https://www.youtube.com/watch?v=q6i8o3kkO9k
 
-Tuy không tái sử dụng assets, nhưng ta vẫn thấy có sự nhất quán qua các phần game khác nhau. Điều này nếu giải thích thuần theo hướng UI sẽ khó có thể trình bày, mà phải nói đến UX.
-
 ### Mỗi game một ngôn ngữ thị giác
 
 **Persona 3 Reload: chìm xuống nước**
