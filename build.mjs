@@ -25,6 +25,28 @@ const stripTags = h => h.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replac
 const clip = (s, n) => s.length <= n ? s : s.slice(0, s.lastIndexOf(' ', n)).replace(/[,.;:–-]+$/, '') + '…';
 const catUrl = slug => `/chuyen-muc/${slug}/`;
 
+// ---------- nhúng YouTube ----------
+// Một dòng chỉ chứa link YouTube (đứng riêng một đoạn) → khung phát video.
+// Hỗ trợ youtube.com/watch?v=, youtu.be/, /shorts/, /live/, /embed/ và mốc thời gian t= / start= (129, 129s, 2m9s, 1h2m3s).
+function youtubeEmbed(href) {
+  let u;
+  try { u = new URL(href); } catch { return null; }
+  const host = u.hostname.replace(/^(www\.|m\.|music\.)/, '');
+  let id = null, short = false;
+  if (host === 'youtu.be') id = u.pathname.slice(1).split('/')[0];
+  else if (host === 'youtube.com' || host === 'youtube-nocookie.com') {
+    const seg = u.pathname.split('/').filter(Boolean);
+    if (seg[0] === 'watch') id = u.searchParams.get('v');
+    else if (['shorts', 'live', 'embed'].includes(seg[0])) { id = seg[1]; short = seg[0] === 'shorts'; }
+  }
+  if (!id || !/^[\w-]{11}$/.test(id)) return null;
+  const t = u.searchParams.get('t') || u.searchParams.get('start') || '';
+  const m = t.match(/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s?)?$/);
+  const start = m ? (+(m[1] || 0)) * 3600 + (+(m[2] || 0)) * 60 + (+(m[3] || 0)) : 0;
+  const src = `https://www.youtube-nocookie.com/embed/${id}${start ? `?start=${start}` : ''}`;
+  return `<div class="embed embed-video${short ? ' embed-short' : ''}"><iframe src="${src}" title="Video YouTube" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>\n`;
+}
+
 function parseFrontmatter(src) {
   const m = src.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?/);
   if (!m) return { data: {}, body: src };
@@ -66,6 +88,15 @@ function loadPosts() {
 
     const toc = []; const used = new Set();
     const renderer = {
+      paragraph({ tokens }) {
+        // đoạn chỉ có đúng một link YouTube trần (chữ hiển thị = chính URL) → nhúng video
+        const only = tokens.filter(t => !(t.type === 'text' && !t.text.trim()));
+        if (only.length === 1 && only[0].type === 'link' && only[0].text.trim() === only[0].href) {
+          const embed = youtubeEmbed(only[0].href);
+          if (embed) return embed;
+        }
+        return false; // để marked xử lý như bình thường
+      },
       heading({ tokens, depth }) {
         const html = this.parser.parseInline(tokens);
         let id = slugify(stripTags(html)), base = id, n = 2;

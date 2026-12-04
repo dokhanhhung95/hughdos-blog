@@ -16,6 +16,7 @@
 - Gạch đầu dòng dạng `- **Nhãn:** nội dung` khi liệt kê, so sánh; bảng khi so sánh nhiều chiều.
 - Trích dẫn dùng `>`.
 - Độ dài 1.500–2.500 từ. Đoạn văn ngắn, dễ đọc lướt.
+- Video YouTube: dán link trần trên một dòng riêng (dòng trống trên và dưới) là tự thành khung phát. Muốn phát từ giữa video thì thêm mốc thời gian, ví dụ `&t=129` hoặc `?t=2m9s`. Link có chữ `[...](...)` hay link nằm giữa câu vẫn là link thường.
 - Ảnh bìa: bài tự động KHÔNG tạo ảnh bìa (không chạy `tools/make-cover.py`, không thêm dòng `cover:`). Không lấy ảnh từ internet. Anh Hưng tự chọn và thêm ảnh.
 
 ## Series
