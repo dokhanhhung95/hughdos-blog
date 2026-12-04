@@ -3,12 +3,12 @@ title: Đằng sau giao diện menu sexy của Persona! Triết lý thiết kế
 date: 2026-12-04T10:10
 category: design
 tags:
-  - ui
-  - ux
-  - persona
-  - atlus
-  - game-design
-  - design
+ - ui
+ - ux
+ - persona
+ - atlus
+ - game-design
+ - design
 cover: /images/uploads/pasted-image-1796354525551.webp
 excerpt: ''
 draft: false
@@ -25,13 +25,13 @@ Câu hỏi là: Họ làm vậy để làm gì? Nó có thật sự "tốt" về
 
 Trước khi bàn chuyện màu sắc hay font chữ, tôi nghĩ bí mật lớn nhất của Atlus nằm ở chỗ khác: họ đặt UI vào đâu trong bộ máy làm game.
 
-Trong một cuộc phỏng vấn với Denfaminicogamer, đạo diễn Katsura Hashino (người đứng sau Persona 3, 4, 5 và Metaphor: ReFantazio) chỉ ra một thói quen của ngành game Nhật: UI thường được giao cho nhân viên mới, còn designer giỏi nhất thì đi vẽ nhân vật và bối cảnh. Ông thẳng thừng gọi đó là một sai lầm, và nói đó là lý do designer UI ở Atlus được trả lương cao. ([GamesRadar](https://www.gamesradar.com/persona-3-reloads-ui-goes-hard-and-one-indie-dev-reckons-theyve-figured-out-why))
+Trong một cuộc phỏng vấn với Denfaminicogamer, đạo diễn Katsura Hashino (người đứng sau Persona 3, 4, 5 và Metaphor: ReFantazio) chỉ ra một thói quen của ngành game Nhật: UI thường được giao cho nhân viên mới, còn designer giỏi nhất thì đi vẽ nhân vật và bối cảnh. Ông thẳng thừng gọi đó là một sai lầm, và nói đó là lý do designer UI ở Atlus được trả lương cao.
 
 Vài chi tiết đáng để ý:
 
 - **Giữ người lâu năm.** Maki Hikizu, lead interface designer của Persona 3 Reload, từng làm UI cho Persona 5, Persona 5 Royal và Persona Q2. Kinh nghiệm được tích lũy qua từng dự án chứ không phải làm lại từ đầu.
-- **Cả team cùng hiểu tầm quan trọng của UI.** Producer Ryota Niitsuma của P3 Reload kể rằng toàn bộ đội Persona làm việc với nhận thức chung về vai trò của giao diện. ([Automaton](https://automaton-media.com/en/news/20240207-26873/))
-- **Dám trao quyền cho người mới có tư duy khác.** Koji Ise, lead UI của Metaphor, vào Atlus năm 2018 sau thời gian làm web trong ngành quảng cáo, và Metaphor là game đầu tiên anh thiết kế. ([GamesRadar](https://www.gamesradar.com/games/jrpg/the-lead-ui-designer-on-metaphor-refantazio-had-never-designed-for-a-game-before-he-just-rolled-up-and-made-some-of-the-best-ui-ive-ever-seen-in-a-jrpg))
+- **Cả team cùng hiểu tầm quan trọng của UI.** Producer Ryota Niitsuma của P3 Reload kể rằng toàn bộ đội Persona làm việc với nhận thức chung về vai trò của giao diện.
+- **Dám trao quyền cho người mới có tư duy khác.** Koji Ise, lead UI của Metaphor, vào Atlus năm 2018 sau thời gian làm web trong ngành quảng cáo, và Metaphor là game đầu tiên anh thiết kế.
 
 Hashino cũng giải thích vì sao RPG cần đầu tư UI hơn thể loại khác: người chơi dành rất nhiều thời gian để chỉnh trang bị, đội hình, kỹ năng, tức là sống trong menu. Một khi bạn thừa nhận menu chiếm một phần lớn thời gian trải nghiệm, việc đầu tư vào nó trở thành chuyện hiển nhiên chứ không còn là xa xỉ.
 
@@ -81,7 +81,7 @@ Hầu hết game coi menu là "meta": bước ra khỏi thế giới game để 
 
 ### Mỗi màn hình là một thiết kế riêng
 
-Theo Hashino, shop hay menu chính đều có một chương trình chạy riêng và một bản thiết kế riêng, và việc này ngốn rất nhiều thời gian. ([Kotaku](https://kotaku.com/metaphor-refantazio-persona-5-menu-ui-hashino-1851667088)) Đây là điều ngược hẳn với tư duy component tái sử dụng mà bọn tôi làm sản phẩm vẫn theo. Hệ quả: không màn nào trông như "một form điền sẵn".
+Theo Hashino, shop hay menu chính đều có một chương trình chạy riêng và một bản thiết kế riêng, và việc này ngốn rất nhiều thời gian. Đây là điều ngược hẳn với tư duy component tái sử dụng mà bọn tôi làm sản phẩm vẫn theo. Hệ quả: không màn nào trông như "một form điền sẵn".
 
 Nếu muốn đào sâu hơn, video dưới đây là một game designer mổ xẻ UI của Persona 5, bộ khung mà Royal giữ gần như nguyên vẹn: vì sao nó hỗn loạn mà vẫn dùng được, và phong cách ấy ảnh hưởng thế nào đến trải nghiệm người chơi.
 
@@ -89,25 +89,25 @@ https://www.youtube.com/watch?v=uhIZMrO3PdQ
 
 ### Chuyển động là phản hồi, không chỉ là trang trí
 
-Ở Metaphor, gần như mọi lần bấm nút đều kèm một hiệu ứng thị giác. ([PC Gamer](https://pcgamer.com/games/rpg/persona-and-metaphor-refantazios-ui-designer-is-open-to-accessibility-options-for-players-who-find-the-stylish-menus-overstimulating-that-is-something-we-understand-well-need-to-work-on-and-provide-in-the-future)) Đồng nghiệp của Hashino là Shigenori Soejima cũng nhấn mạnh UI của họ không chỉ đẹp mà còn phải vận hành tốt và "cảm giác tuyệt" khi dùng. Chuyển động nhanh, dứt khoát khiến thao tác lặp đi lặp lại (mở túi đồ lần thứ 500) vẫn sướng tay. ([GamesRadar](https://gamesradar.com/games/rpg/how-did-persona-5-persona-3-and-now-metaphor-refantazio-achieve-some-of-the-best-ui-in-jrpg-history-its-veteran-atlus-director-stresses-unity-and-support-for-dev-teams))
+Ở Metaphor, gần như mọi lần bấm nút đều kèm một hiệu ứng thị giác. Đồng nghiệp của Hashino là Shigenori Soejima cũng nhấn mạnh UI của họ không chỉ đẹp mà còn phải vận hành tốt và "cảm giác tuyệt" khi dùng. Chuyển động nhanh, dứt khoát khiến thao tác lặp đi lặp lại (mở túi đồ lần thứ 500) vẫn sướng tay.
 
 ### Đơn sắc + tương phản cực đại để "gánh" sự hỗn loạn
 
 Bố cục của Persona 5 Royal nghiêng ngả, chữ nhảy múa, nhưng bảng màu chỉ có đỏ, đen, trắng. P3 Reload cũng gói gọn trong các sắc độ xanh. Đây là mẹo tôi thấy đáng học nhất: khi bố cục đã "quậy", màu sắc phải kỷ luật. Tương phản sáng tối mạnh giúp mắt vẫn tìm ra lựa chọn đang được focus giữa một rừng chuyển động.
 
-Đây cũng là lý do Masahiro Sakurai (cha đẻ Kirby và Smash Bros.) từng gọi UI của Persona 5, bản gốc trước khi có Royal, là giao diện game yêu thích nhất của ông trên kênh YouTube "Creating Games". ([Automaton](https://automaton-media.com/en/news/20240207-26873/))
+Đây cũng là lý do Masahiro Sakurai (cha đẻ Kirby và Smash Bros.) từng gọi UI của Persona 5, bản gốc trước khi có Royal, là giao diện game yêu thích nhất của ông trên kênh YouTube "Creating Games".
 
 ## Mặt trái: đẹp không miễn phí
 
 Nếu chỉ khen thì bài này sẽ thành bài PR. Ở góc nhìn UX, phong cách của Atlus có ba cái giá rõ ràng.
 
-**Khả năng đọc.** Chính Hashino thừa nhận các bản menu đầu tiên khi làm Persona 5, nền móng của Royal sau này, "không thể đọc nổi", team đã phải tinh chỉnh rất nhiều lần mới đạt mức dùng được. ([GamesRadar](https://www.gamesradar.com/games/jrpg/persona-director-and-jrpg-veteran-says-the-amazing-menus-in-metaphor-refantazio-were-really-annoying-to-make-just-as-persona-5s-were-impossible-to-read-at-first)) Những góc nghiêng và chữ cắt dán mà ta thấy đẹp là kết quả của cả một quá trình "gọt" cho đến khi đọc được.
+**Khả năng đọc.** Chính Hashino thừa nhận các bản menu đầu tiên khi làm Persona 5, nền móng của Royal sau này, "không thể đọc nổi", team đã phải tinh chỉnh rất nhiều lần mới đạt mức dùng được. Những góc nghiêng và chữ cắt dán mà ta thấy đẹp là kết quả của cả một quá trình "gọt" cho đến khi đọc được.
 
-**Accessibility.** Một số người chơi Metaphor báo cáo cảm thấy buồn nôn, chóng mặt, khó chịu về thể chất trước các chi tiết và hạt chuyển động trong menu. Koji Ise thừa nhận vấn đề và nói sẽ cần làm chế độ tinh giản trong tương lai, nhưng giờ thì rất khó vì UI đã gắn chặt với cơ chế game. ([PC Gamer](https://pcgamer.com/games/rpg/persona-and-metaphor-refantazios-ui-designer-is-open-to-accessibility-options-for-players-who-find-the-stylish-menus-overstimulating-that-is-something-we-understand-well-need-to-work-on-and-provide-in-the-future)) Bài học kinh điển: accessibility phải được tính từ ngày đầu, vá vào sau thì đắt gấp bội.
+**Accessibility.** Một số người chơi Metaphor báo cáo cảm thấy buồn nôn, chóng mặt, khó chịu về thể chất trước các chi tiết và hạt chuyển động trong menu. Koji Ise thừa nhận vấn đề và nói sẽ cần làm chế độ tinh giản trong tương lai, nhưng giờ thì rất khó vì UI đã gắn chặt với cơ chế game. Bài học kinh điển: accessibility phải được tính từ ngày đầu, vá vào sau thì đắt gấp bội.
 
 **Chi phí sản xuất.** Hashino mô tả việc làm menu kiểu này là "thật sự phiền" và ngốn nhiều thời gian hơn dự tính. Mỗi màn một thiết kế riêng nghĩa là mỗi màn một lần code, một lần test, một lần sửa khi localize sang ngôn ngữ khác. Không phải studio nào cũng gánh nổi.
 
-Ngoài ra còn một đánh đổi nhỏ: bản gốc Persona 3 có một chi tiết UI gắn lệnh chiến đấu với chủ đề cái chết, và Kotaku cho rằng P3 Reload đã đánh mất nó khi làm lại. ([Kotaku](https://kotaku.com/persona-3-reload-ui-loses-the-originals-best-feature-1851225937)) Đẹp hơn chưa chắc đã "có ý nghĩa" hơn.
+Ngoài ra còn một đánh đổi nhỏ: bản gốc Persona 3 có một chi tiết UI gắn lệnh chiến đấu với chủ đề cái chết, và Kotaku cho rằng P3 Reload đã đánh mất nó khi làm lại. Đẹp hơn chưa chắc đã "có ý nghĩa" hơn.
 
 ## Bài học cho người làm sản phẩm
 

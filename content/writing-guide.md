@@ -30,6 +30,7 @@
 ## Tính chính xác
 - Tin tức, số liệu, chi tiết game/bóng đá/sản phẩm: tra cứu trước khi viết, không bịa. Không chắc thì bỏ.
 - Không chép nguyên văn từ nguồn khác; trích dẫn ngắn, ghi rõ nguồn.
+- KHÔNG chèn link nguồn giữa bài (kiểu "(GamesRadar)" sau câu) để bài đọc liền mạch. Gom toàn bộ nguồn vào mục "Nguồn tham khảo" cuối bài. Trong bài chỉ nêu tên người/nơi phát biểu bằng lời (vd. "trong phỏng vấn với Denfaminicogamer").
 
 ## Điểm tin Liverpool (lịch riêng hằng tuần, chuyên mục football)
 - Tiêu đề luôn theo cấu trúc `Điểm tin Liverpool DD/MM: <giật tít>`; tên file `YYYY-MM-DD-diem-tin-liverpool-DD-MM.md`. Ví dụ: "Điểm tin Liverpool 27/11: Hai trận, bảy bàn, sạch lưới trước derby Merseyside".
