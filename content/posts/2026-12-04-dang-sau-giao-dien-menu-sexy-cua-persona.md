@@ -43,7 +43,7 @@ Hashino cũng giải thích vì sao RPG cần đầu tư UI hơn thể loại kh
 | --- | --- | --- | --- |
 | Persona 3 Reload (2024) | Xanh dương lạnh | Nước, bong bóng, mảnh kính; nhân vật chìm dần trong lòng nước | Cái chết, sự cô đơn, nội tâm nhân vật chính |
 | Persona 4 (bản gốc) | Vàng tươi | TV, kênh truyền hình, không khí show tạp kỹ | Sự thật bị che đậy sau màn ảnh và truyền thông |
-| Persona 5 / Royal | Đỏ, đen, trắng | Pop-punk, chữ cắt dán kiểu thư tống tiền, góc cạnh sắc nhọn | Nổi loạn, chống lại trật tự xã hội |
+| Persona 5 Royal | Đỏ, đen, trắng | Pop-punk, chữ cắt dán kiểu thư tống tiền, góc cạnh sắc nhọn | Nổi loạn, chống lại trật tự xã hội |
 | Metaphor: ReFantazio (2024) | Nhiều màu, chất vẽ tay | Tranh vẽ, chữ rune mã hóa từ Esperanto, nhân vật nằm dài ở menu chính | Giả tưởng phương Tây nhìn qua lăng kính Atlus |
 | Persona 4 Revival (18/02/2027) | Xanh ngọc và vàng | Phản chiếu, nền tối, nhiều kiểu chữ nổi bật | Làm mới P4 nhưng giữ "gen" màu vàng cũ |
 
@@ -53,9 +53,9 @@ Hashino cũng giải thích vì sao RPG cần đầu tư UI hơn thể loại kh
 
 https://www.youtube.com/watch?v=4d6x1CIgLSc
 
-**Persona 5:** từ màn tiêu đề qua từng menu Skill, Item, Equip, Persona, Status, Confidant.
+**Persona 5 Royal:** menu chính, menu lệnh rồi đến giao diện chiến đấu. Video đặt Royal cạnh Persona 5 Strikers để so sánh, bạn cứ nhìn phần Royal.
 
-https://www.youtube.com/watch?v=ZjMRZlNvGFA
+https://www.youtube.com/watch?v=Jph48DYwBTo
 
 **Metaphor: ReFantazio:** menu tạm dừng từ Skill, Item, Party đến Calendar, thấy rõ chất tranh vẽ và cách chuyển màn.
 
@@ -83,7 +83,7 @@ Hầu hết game coi menu là "meta": bước ra khỏi thế giới game để 
 
 Theo Hashino, shop hay menu chính đều có một chương trình chạy riêng và một bản thiết kế riêng, và việc này ngốn rất nhiều thời gian. ([Kotaku](https://kotaku.com/metaphor-refantazio-persona-5-menu-ui-hashino-1851667088)) Đây là điều ngược hẳn với tư duy component tái sử dụng mà bọn tôi làm sản phẩm vẫn theo. Hệ quả: không màn nào trông như "một form điền sẵn".
 
-Nếu bạn tò mò "bên dưới nắp capo" trông thế nào, video dưới đây dùng RenderDoc để tách từng lớp mà engine vẽ nên một màn menu P5. Xem xong bạn sẽ hiểu vì sao Hashino bảo mỗi màn là một "chương trình riêng".
+Nếu bạn tò mò "bên dưới nắp capo" trông thế nào, video dưới đây dùng RenderDoc để tách từng lớp mà engine vẽ nên một màn menu Persona 5, bộ khung mà Royal giữ gần như nguyên vẹn. Xem xong bạn sẽ hiểu vì sao Hashino bảo mỗi màn là một "chương trình riêng".
 
 https://www.youtube.com/watch?v=RtmAoMJ10V0
 
@@ -93,15 +93,15 @@ https://www.youtube.com/watch?v=RtmAoMJ10V0
 
 ### Đơn sắc + tương phản cực đại để "gánh" sự hỗn loạn
 
-Bố cục của P5 nghiêng ngả, chữ nhảy múa, nhưng bảng màu chỉ có đỏ, đen, trắng. P3 Reload cũng gói gọn trong các sắc độ xanh. Đây là mẹo tôi thấy đáng học nhất: khi bố cục đã "quậy", màu sắc phải kỷ luật. Tương phản sáng tối mạnh giúp mắt vẫn tìm ra lựa chọn đang được focus giữa một rừng chuyển động.
+Bố cục của Persona 5 Royal nghiêng ngả, chữ nhảy múa, nhưng bảng màu chỉ có đỏ, đen, trắng. P3 Reload cũng gói gọn trong các sắc độ xanh. Đây là mẹo tôi thấy đáng học nhất: khi bố cục đã "quậy", màu sắc phải kỷ luật. Tương phản sáng tối mạnh giúp mắt vẫn tìm ra lựa chọn đang được focus giữa một rừng chuyển động.
 
-Đây cũng là lý do Masahiro Sakurai (cha đẻ Kirby và Smash Bros.) từng gọi UI của Persona 5 là giao diện game yêu thích nhất của ông trên kênh YouTube "Creating Games". ([Automaton](https://automaton-media.com/en/news/20240207-26873/))
+Đây cũng là lý do Masahiro Sakurai (cha đẻ Kirby và Smash Bros.) từng gọi UI của Persona 5, bản gốc trước khi có Royal, là giao diện game yêu thích nhất của ông trên kênh YouTube "Creating Games". ([Automaton](https://automaton-media.com/en/news/20240207-26873/))
 
 ## Mặt trái: đẹp không miễn phí
 
 Nếu chỉ khen thì bài này sẽ thành bài PR. Ở góc nhìn UX, phong cách của Atlus có ba cái giá rõ ràng.
 
-**Khả năng đọc.** Chính Hashino thừa nhận bản menu đầu tiên của Persona 5 "không thể đọc nổi", team đã phải tinh chỉnh rất nhiều lần mới đạt mức dùng được. ([GamesRadar](https://www.gamesradar.com/games/jrpg/persona-director-and-jrpg-veteran-says-the-amazing-menus-in-metaphor-refantazio-were-really-annoying-to-make-just-as-persona-5s-were-impossible-to-read-at-first)) Những góc nghiêng và chữ cắt dán mà ta thấy đẹp là kết quả của cả một quá trình "gọt" cho đến khi đọc được.
+**Khả năng đọc.** Chính Hashino thừa nhận các bản menu đầu tiên khi làm Persona 5, nền móng của Royal sau này, "không thể đọc nổi", team đã phải tinh chỉnh rất nhiều lần mới đạt mức dùng được. ([GamesRadar](https://www.gamesradar.com/games/jrpg/persona-director-and-jrpg-veteran-says-the-amazing-menus-in-metaphor-refantazio-were-really-annoying-to-make-just-as-persona-5s-were-impossible-to-read-at-first)) Những góc nghiêng và chữ cắt dán mà ta thấy đẹp là kết quả của cả một quá trình "gọt" cho đến khi đọc được.
 
 **Accessibility.** Một số người chơi Metaphor báo cáo cảm thấy buồn nôn, chóng mặt, khó chịu về thể chất trước các chi tiết và hạt chuyển động trong menu. Koji Ise thừa nhận vấn đề và nói sẽ cần làm chế độ tinh giản trong tương lai, nhưng giờ thì rất khó vì UI đã gắn chặt với cơ chế game. ([PC Gamer](https://pcgamer.com/games/rpg/persona-and-metaphor-refantazios-ui-designer-is-open-to-accessibility-options-for-players-who-find-the-stylish-menus-overstimulating-that-is-something-we-understand-well-need-to-work-on-and-provide-in-the-future)) Bài học kinh điển: accessibility phải được tính từ ngày đầu, vá vào sau thì đắt gấp bội.
 
@@ -111,7 +111,7 @@ Ngoài ra còn một đánh đổi nhỏ: bản gốc Persona 3 có một chi ti
 
 ## Bài học cho người làm sản phẩm
 
-Bạn không cần làm app ngân hàng trông như Persona 5 (và làm thế thì đội compliance sẽ gọi bạn lên phòng họp). Nhưng có vài điều tôi nghĩ mang về được:
+Bạn không cần làm app ngân hàng trông như Persona 5 Royal (và làm thế thì đội compliance sẽ gọi bạn lên phòng họp). Nhưng có vài điều tôi nghĩ mang về được:
 
 | Atlus làm | Bản áp dụng cho app, web |
 | --- | --- |
