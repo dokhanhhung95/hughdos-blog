@@ -15,7 +15,7 @@ draft: false
 archived: false
 ---
 
-Có một kiểu khen rất lạ mà gần như chỉ game của Atlus mới nhận được, đó là người ta chụp màn hình để khen... giao diện menu. Không phải boss, không phải cảnh cắt, mà là màn hình tạm dừng để chọn đồ, chọn kỹ năng...
+Có một kiểu khen rất lạ mà gần như chỉ dành cho game nhà Atlus, đó là người ta chụp màn hình để khen... giao diện menu. Không phải boss, không phải cảnh cắt, mà là màn hình khi tạm dừng để chọn cài đặt, chọn đồ, chọn kỹ năng...
 
 Một giao diện rất phô trương, animation nhảy múa trước mắt người chơi, màu sắc tương phản gần như cực đại, đi ngược hẳn thuần phong mỹ tục của ngành UX/UI: simple, consistent, informative ... Ấy vậy mà lại rất khéo léo, ấn tượng và sống động đến mức chiếm trọn spotlight của game.
 
