@@ -61,7 +61,7 @@ https://www.youtube.com/watch?v=Jph48DYwBTo
 
 https://www.youtube.com/watch?v=L4ypdFi8zo8
 
-**Persona 4 Revival:** trailer tính năng mới chính thức của Atlus, có lướt qua giao diện xanh ngọc và vàng.
+**Persona 4 Revival:** trailer giới thiệu tính năng mới, có lướt qua giao diện xanh ngọc và vàng.
 
 https://www.youtube.com/watch?v=q6i8o3kkO9k
 
@@ -83,9 +83,9 @@ Hầu hết game coi menu là "meta": bước ra khỏi thế giới game để 
 
 Theo Hashino, shop hay menu chính đều có một chương trình chạy riêng và một bản thiết kế riêng, và việc này ngốn rất nhiều thời gian. ([Kotaku](https://kotaku.com/metaphor-refantazio-persona-5-menu-ui-hashino-1851667088)) Đây là điều ngược hẳn với tư duy component tái sử dụng mà bọn tôi làm sản phẩm vẫn theo. Hệ quả: không màn nào trông như "một form điền sẵn".
 
-Nếu bạn tò mò "bên dưới nắp capo" trông thế nào, video dưới đây dùng RenderDoc để tách từng lớp mà engine vẽ nên một màn menu Persona 5, bộ khung mà Royal giữ gần như nguyên vẹn. Xem xong bạn sẽ hiểu vì sao Hashino bảo mỗi màn là một "chương trình riêng".
+Nếu muốn đào sâu hơn, video dưới đây là một game designer mổ xẻ UI của Persona 5, bộ khung mà Royal giữ gần như nguyên vẹn: vì sao nó hỗn loạn mà vẫn dùng được, và phong cách ấy ảnh hưởng thế nào đến trải nghiệm người chơi.
 
-https://www.youtube.com/watch?v=RtmAoMJ10V0
+https://www.youtube.com/watch?v=uhIZMrO3PdQ
 
 ### Chuyển động là phản hồi, không chỉ là trang trí
 
