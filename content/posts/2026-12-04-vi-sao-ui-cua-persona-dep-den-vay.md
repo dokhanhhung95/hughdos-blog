@@ -1,5 +1,5 @@
 ---
-title: 'Vì sao UI của Persona đẹp đến vậy? Mổ xẻ triết lý thiết kế giao diện của Atlus'
+title: Đằng sau giao diện menu sexy của Persona! Triết lý thiết kế UI/UX của Atlus
 date: 2026-12-04T10:10
 category: design
 tags:
@@ -7,7 +7,9 @@ tags:
   - ux
   - persona
   - atlus
-  - metaphor-refantazio
+  - game-design
+  - design
+cover: /images/uploads/pasted-image-1796353978707.webp
 excerpt: ''
 draft: true
 archived: false
@@ -15,7 +17,9 @@ archived: false
 
 Có một kiểu khen rất lạ mà gần như chỉ game của Atlus mới nhận được: người ta chụp màn hình… cái menu. Không phải boss, không phải cảnh cắt, mà là màn hình chọn đồ, chọn kỹ năng, bấm nút Pause. Persona 3 Reload ra mắt đầu năm 2024 và thứ lan truyền mạnh nhất trên mạng xã hội lại là menu tạm dừng, đến mức nhiều người gọi nó là "menu gợi cảm nhất lịch sử game".
 
-Là một người làm UX/UI hằng ngày, tôi thấy hiện tượng này đáng mổ xẻ nghiêm túc. Phần lớn sản phẩm chúng ta làm coi giao diện là lớp "vỏ" trung tính, càng vô hình càng tốt. Atlus đi theo hướng ngược lại: giao diện là một phần của nhân vật, của câu chuyện, của cảm xúc. Câu hỏi của bài này là: họ làm vậy bằng cách nào, nó có thật sự "tốt" theo nghĩa UX không, và bạn mang được gì từ đó về công việc của mình.
+Phần lớn game thường coi menu là lớp "vỏ" trung tính, càng vô hình càng tốt, thậm chí người ta còn phát minh ra tính năng ẩn HUD. Atlus thì khác, họ coi giao diện là một phần của nhân vật, của câu chuyện, của cảm xúc. 
+
+Câu hỏi là: Họ làm vậy để làm gì? Nó có thật sự "tốt" về mặt UX không? Và tôi, với tư cách là 1 UXUI đang làm việc tại ngân hàng, học được gì từ đó.
 
 ## Không phải phép màu, mà là cách tổ chức đội ngũ
 
