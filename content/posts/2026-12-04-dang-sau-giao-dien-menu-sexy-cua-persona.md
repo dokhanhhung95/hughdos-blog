@@ -1,5 +1,5 @@
 ---
-title: Đằng sau giao diện menu sexy của Persona! Triết lý thiết kế UI/UX của Atlus
+title: 'Đằng sau giao diện menu sexy của Persona: Triết lý thiết kế UI/UX của Atlus'
 date: 2026-12-04T10:10
 category: design
 tags:
